@@ -23,7 +23,8 @@ chequered line first.
 
 Everything is original: one hand-drawn canvas circuit, no libraries, no
 network, no assets — a single static `game/index.html` that plays offline in
-desktop Chrome at 1280×800 (responsive scaling).
+desktop Chrome at 1280×800 (responsive scaling). Tip: hold a drift through
+the long pond bend and release on the straight for the longest boost.
 
 ## How to play
 
